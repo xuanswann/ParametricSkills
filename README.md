@@ -31,6 +31,7 @@ ParametricSkills encodes a textual skill into a LoRA adapter for a large languag
 
 | Date | News |
 | --- | --- |
+| **2026-12** | *Parametric Skills* is featured in [Awesome Context-to-LoRA](https://github.com/QishuaiWen/Awesome-Context-to-LoRA) under **Task, Skill & Behavior Conditioning**, with dedicated [reading notes](https://github.com/QishuaiWen/Awesome-Context-to-LoRA/blob/main/docs/reading-notes/skills.md#parametric-skills)! |
 | **2026-12** | Six months after its [arXiv release](https://arxiv.org/abs/2606.30015), *Parametric Skills* has surpassed **10 citations** on [Google Scholar](https://scholar.google.com/scholar?oi=bibs&hl=en&cites=752752322660748250&as_sdt=5)! |
 | **2026-11** | Our paper has reached **77 upvotes** on [alphaXiv](https://www.alphaxiv.org/en/abs/2606.30015)! Thank you for your support! |
 | **2026-11** | Our [project page](https://hhnqqq.github.io/ParametricSkills/#top) is now live! |
